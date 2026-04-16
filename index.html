@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess the Number | Premium Game</title>
+    <meta name="description" content="A premium Guess the Number game with modern design and animations.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <main class="game-card">
+            <h1>Guess the Number</h1>
+            <p class="subtitle">Enter a number between 1 and 100</p>
+
+            <div class="stats">
+                <div class="stat-item">
+                    <span id="attempts" class="stat-value">0</span>
+                    <span class="stat-label">Attempts</span>
+                </div>
+                <div class="stat-item">
+                    <span id="best-score" class="stat-value">-</span>
+                    <span class="stat-label">Best</span>
+                </div>
+            </div>
+
+            <div class="input-group">
+                <input type="number" id="guess-input" placeholder="?" min="1" max="100" autofocus>
+            </div>
+
+            <button id="guess-btn" class="btn-primary">Make Guess</button>
+
+            <div class="feedback">
+                <p id="message" class="msg">Start guessing...</p>
+            </div>
+
+            <button id="reset-btn" class="btn-reset" style="display: none;">Play Again</button>
+        </main>
+    </div>
+
+    <canvas id="confetti"></canvas>
+
+    <script src="script.js"></script>
+</body>
+</html>
